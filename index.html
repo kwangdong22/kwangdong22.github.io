@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Tony Ko — Management Engineering</title>
+<meta name=description content="Tony Ko, University of Waterloo Management Engineering student. Selected work in software development and data analysis.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:30px}
+body{margin:0;background:#f9fafc;color:#11172a;font:17px/1.55 Arial,Helvetica,sans-serif;--blue:#244df5;--line:#d5dae6}
+main,header,footer{width:min(88%,1190px);margin:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:5px}a:hover{color:var(--blue)}
+header,nav,.actions,.bar,footer,.controls{display:flex;align-items:center;gap:26px}header,footer,.bar{justify-content:space-between}
+header{height:86px;border-bottom:1px solid var(--line)}header a,.actions a{text-decoration:none;font-size:1rem;font-weight:600}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;letter-spacing:-1px}.logo i{width:30px;height:26px;background:repeating-linear-gradient(90deg,var(--blue) 0 7px,transparent 7px 11px);transform:skew(-20deg);margin-left:4px}
+.hero,.feature,.row{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%}
+.hero{padding:clamp(60px,7vw,115px) 0}.hero p{font-size:clamp(19px,1.55vw,23px);max-width:485px;line-height:1.45;letter-spacing:-.45px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(76px,9.1vw,145px);letter-spacing:-.087em;line-height:1;margin:18px 0 25px -.055em;font-weight:600}
+h1 span,.tag,.links a{color:var(--blue)}
+.tag,small,.caption{font:14px/1.5 'Courier New',monospace}.tag{font-weight:bold;letter-spacing:.06em;text-transform:uppercase}
+.actions{margin-top:35px}.actions a:first-child{background:var(--blue);color:white;padding:14px 24px;border-radius:7px}.actions a:first-child:hover{background:#153ac8}.actions a+a{border-bottom:1px solid}
+figure{margin:0;min-width:0}canvas{display:block;width:100%;aspect-ratio:1.36;cursor:grab;touch-action:pan-y}canvas:active{cursor:grabbing}
+.caption{color:#53617b;display:flex;justify-content:center;gap:12px;font-size:13px}
+section,article,footer{border-top:1px solid var(--line)}.hero{border:none}
+h2{font-size:clamp(37px,4vw,62px);letter-spacing:-.065em;font-weight:500;line-height:1.1}
+.bar{padding:40px 0}.bar a,.links{font-size:16px}
+article{padding:44px 0}
+h3{font-size:clamp(26px,2.55vw,39px);line-height:1.13;letter-spacing:-.05em;font-weight:550;margin:12px 0 16px}
+article p{max-width:590px;color:#414b60;margin:0 0 20px}
+small{color:#495571;display:block}.links{margin-top:22px}
+.plot{background:#e9efff;padding:24px;border-radius:12px}.controls{gap:5px;flex-wrap:wrap}.controls button{font:inherit;font-size:14px;background:transparent;border:1px solid #b2bee1;padding:7px 13px;border-radius:20px;color:#132346;cursor:pointer}
+.controls [aria-pressed=true]{background:#193fda;color:white;border-color:#193fda}
+svg{width:100%;display:block;margin:14px 0}output{font:15px monospace;color:#173899;display:block}
+.row{grid-template-columns:38% 1fr;align-items:start}.row h3{margin-top:0}
+#experience{margin-top:35px}#experience h3{font-size:26px}
+footer{padding:65px 0 85px;flex-wrap:wrap}footer a:first-child{font-size:clamp(21px,3.4vw,48px);letter-spacing:-.05em}
+@media(max-width:780px){header{height:70px}nav{gap:14px}nav a{font-size:14px}.logo{font-size:0;gap:0}.hero,.feature,.row{grid-template-columns:1fr;gap:30px}.hero{padding:54px 0 35px}canvas{max-width:490px;margin:auto}.bar{flex-wrap:wrap;gap:14px;padding:30px 0}.plot{padding:15px}.row{gap:14px}article{padding:32px 0}.actions{gap:18px}.tag{font-size:13px}.caption{font-size:12px}.hero p{max-width:570px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body id="top">
+<header><a class=logo href="#top" aria-label="Tony Ko home"><i></i>Tony Ko</a><nav><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></header>
+<main>
+<section class=hero>
+<div><div class=tag>University of Waterloo</div><h1>Tony Ko<span>.</span></h1>
+<p>I study Management Engineering and build software for exploring data, tracking progress, and simplifying everyday work.</p>
+<div class=actions><a href="#work">View projects</a><a href="https://github.com/kwangdong22">GitHub</a></div></div>
+<figure><canvas id=mesh tabindex=0 aria-label="Interactive mathematical surface. Drag or use left and right arrow keys to rotate."></canvas><figcaption class=caption>Drag to rotate the surface</figcaption></figure>
+</section>
+<section id=work><div class=bar><h2>Selected projects</h2><a href="https://github.com/kwangdong22?tab=repositories">All repositories</a></div>
+<article class=feature><div><div class=tag>Data analysis</div><h3>Curve Fitting Tool</h3>
+<p>How closely does a model follow the data? I built a Streamlit app that fits polynomial and exponential curves to uploaded CSVs and reports the equation, R², and root mean squared error.</p>
+<p>Try a straight line and a quadratic curve on the same sample points. Watch how the prediction error changes.</p>
+<small>Python · NumPy · SciPy · Streamlit</small><div class=links><a href="https://github.com/kwangdong22/curve-fitting-tool">View source</a></div></div>
+<div class=plot><div class=controls><button aria-pressed=false>Linear</button><button aria-pressed=true>Quadratic</button></div>
+<svg viewBox="0 0 440 212" role=img aria-label="Illustrative sample data and fitted curve"></svg>
+<output aria-live=polite></output></div></article>
+<article class=row><div><h3>Hatched</h3><small>React Native · FastAPI · SQLAlchemy</small></div><div><p>I built a workout tracker that rewards consistency. Users log sets, choose a weekly target, and watch an egg hatch into a bird as they meet their goals. The backend tracks consecutive successful weeks and calculates training volume from reps and weight.</p><div class=links><a href="https://github.com/kwangdong22/hatched-workout-tracker">View source</a></div></div></article>
+<article class=row><div><h3>Stock Analyzer</h3><small>Flask · JavaScript · SQLite · Chart.js</small></div><div><p>I built a dashboard for comparing daily price changes and exploring historical prices. Charts update without reloading the page. SQLite saves watchlists, and a five-minute cache lets repeated requests reuse market data.</p><div class=links><a href="https://github.com/kwangdong22/Stock_Analyzer">View source</a></div></div></article></section>
+<section id=experience><div class=bar><h2>Experience</h2></div>
+<article class=row><div><h3>Software Binary Systems Inc.</h3><small>May – Aug 2026 · Waterloo, Ontario</small></div><div><h3>Software Engineer Intern</h3><p>I worked on a staffing platform where recruiters could search candidates across three fields and preview résumés in the app. I also built a password reset flow that keeps links single-use even when two requests arrive together.</p><small>TypeScript · React · Node.js · Express · Firestore</small></div></article>
+<article class=row><div><h3>Culcom</h3><small>Sep 2023 – Feb 2024 · Seongnam, Korea</small></div><div><h3>Advanced Team Lead &amp; Facilitator</h3><p>I led three advanced English discussion sessions each week, guiding groups of six or more through structured conversations.</p></div></article>
+<article class=row><div><h3>University of Waterloo</h3><small>Expected graduation · April 2030</small></div><div><h3>BASc candidate, Management Engineering</h3><p>My coursework includes data structures and algorithms, object-oriented programming, linear algebra, and work design.</p></div></article></section>
+</main><footer id=contact><a href="mailto:kwangdongko@gmail.com">kwangdongko@gmail.com</a><a href="#top">Back to top</a></footer>
+<script>
+const c=document.querySelector('canvas'),ctx=c.getContext('2d')
+let angle=.62,drag=null
+function draw(){
+ const w=c.clientWidth,h=c.clientHeight,d=Math.min(2,devicePixelRatio)
+ c.width=w*d;c.height=h*d;ctx.scale(w*d/600,h*d/441)
+ const s=Math.sin(angle),t=Math.cos(angle),faces=[],grid=[]
+ for(let i=0;i<=48;i++){
+ grid[i]=[]
+ for(let j=0;j<=48;j++){
+ const x=i/24-1,y=j/24-1,u=x*t-y*s,v=x*s+y*t
+ const z=1.32*Math.exp(-4*((x+.25)**2+(y+.14)**2))-.7*Math.exp(-7*((x-.48)**2+(y-.24)**2))+.19*Math.sin(4*x+2*y)
+ grid[i][j]=[300+202*u,253+84*v-128*z,v]
+ if(i&&j)faces.push([grid[i-1][j-1],grid[i][j-1],grid[i][j],grid[i-1][j]])
+ }}
+ ctx.lineWidth=1.15;ctx.strokeStyle='#2049fa';ctx.fillStyle='#f9fafc'
+ for(const f of faces.sort((a,b)=>a[0][2]-b[0][2])){
+ ctx.beginPath();for(let p of f)ctx.lineTo(p[0],p[1]);ctx.closePath();ctx.fill();ctx.stroke()
+ }}
+c.onpointerdown=e=>{drag=e.clientX;c.setPointerCapture(e.pointerId)}
+c.onpointermove=e=>{if(drag!==null){angle+=(e.clientX-drag)*.012;drag=e.clientX;draw()}}
+c.onlostpointercapture=()=>drag=null
+c.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){angle+=e.key==='ArrowLeft'?-.15:.15;draw();e.preventDefault()}}
+new ResizeObserver(draw).observe(c)
+const data=[14,10,11,6,7,4,3,5,6,6,10,12,14,19,23,26,32],sum=f=>data.reduce((a,y,i)=>a+f(i-8,y),0),avg=sum((x,y)=>y)/17,m=sum(x=>x*x)/17,b=sum((x,y)=>x*y)/sum(x=>x*x),buttons=document.querySelectorAll('button')
+function fit(degree){
+ const a=degree?sum((x,y)=>(x*x-m)*y)/sum(x=>(x*x-m)**2):0
+ const pred=x=>avg+b*x+a*(x*x-m),err=sum((x,y)=>(y-pred(x))**2)
+ const X=x=>220+x*24,Y=y=>192-y*5.2
+ let html=''
+ for(let i=0;i<=4;i++)html+='<path d="M16 '+Y(i*8)+'h408" stroke="#c5d1ee"/>'
+ let line=''
+ for(let i=-80;i<=80;i++)line+=(i===-80?'M':'L')+X(i/10)+' '+Y(pred(i/10))
+ html+='<path d="'+line+'" stroke="#244df5" stroke-width="3.5" fill="none"/>'
+ data.forEach((y,i)=>html+='<circle cx="'+X(i-8)+'" cy="'+Y(y)+'" r="5.5" stroke="white" stroke-width="1.5" fill="#101d43"/>')
+ document.querySelector('svg').innerHTML=html
+ document.querySelector('output').textContent='R² '+(1-err/sum((x,y)=>(y-avg)**2)).toFixed(3)+'   ·   RMSE '+Math.sqrt(err/17).toFixed(2)
+ buttons.forEach((btn,i)=>btn.setAttribute('aria-pressed',i===degree))
+}
+buttons.forEach((btn,i)=>btn.onclick=()=>fit(i));fit(1)
+</script></body></html>
